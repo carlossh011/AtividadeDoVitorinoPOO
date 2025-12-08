@@ -6,4 +6,4 @@
 O vetor com valor fixo só será usado quando o programador souber quantas "gavetas" serão precisas ou usadas, e inicialização co valores especificos quando souber o que já vai em cada gaveta.
 
 # 3. Explique o que significa índice e qual o intervalo válido para um vetor int notas[10].
-O indice são as posições dentro de um vetor, o indice é o número que identifica cada posição dentro do vetor 
+O indice é o número que identifica e permite acessar cada posição específica dentro de um vetor. Funciona como um "endereço" ou "localizador" que indica onde cada elemento esta armazenado na estrutura de dados.
